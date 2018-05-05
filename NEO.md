@@ -143,7 +143,7 @@ _Returns all working nodes and their respective heights. Information is updated 
 /get_all_nodes
 [
   {
-    "url": "http://seed1.cityofzion.io:8080",
+    "url": "http://localhost:8080",
     "height": 1239778
   },
   ...
