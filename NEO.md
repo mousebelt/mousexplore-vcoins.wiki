@@ -1,2 +1,2 @@
-# NEO
-These are Neo apis.
+# Neo node apis
+All api prefix is /api/v1.
