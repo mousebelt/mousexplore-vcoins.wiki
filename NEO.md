@@ -1,3 +1,5 @@
+This will come after done https://github.com/gedanziger/nrlxplore-backend/wiki/Neo
+
 # Neo node apis
 API for accessing data from the NRLXplorer. All data is provided through GET requests in /api/v1.
 
