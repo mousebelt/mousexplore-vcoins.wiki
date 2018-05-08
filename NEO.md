@@ -143,3 +143,32 @@ api prefix: '/api/v1'
         }
  */
 ```
+
+- Get txs from block
+```
+/**
+ * POST /block/txs
+ * Get txs from block
+ * 
+ * @param {String|Int} height: "0x5a6ef8a1b8a4c040145c5fbc0ade618edab81f31ab97618801ad8beee3217fc0" | 3333
+ *                              if height is String, it is hash
+ *                              if height is Number, it is index
+ * 
+ * @return
+ * { "status": "200", "msg": "success", "data": [txs] }
+ * 
+ * tx: {
+        "txid": "0x0ba2f72cabb58bd0e7bdcd4a8cdfd58c6f4e75792cde1bb5285a611213dff96a",
+        "size": 10,
+        "type": "MinerTransaction",
+        "version": 0,
+        "attributes": [],
+        "vin": [],
+        "vout": [],
+        "sys_fee": "0",
+        "net_fee": "0",
+        "scripts": [],
+        "nonce": 1213780983
+    }
+ */
+```
