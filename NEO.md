@@ -29,6 +29,8 @@ neo-vcoin apis
 [postTx](#postTx)  
 
 
+***
+
 ## RPC Call apis
 ### Asset
 <a name="getBalance"/>
@@ -287,6 +289,8 @@ neo-vcoin apis
  */
 ```
 
+
+***
 
 ## Utility apis
 <a name="postBlocksLatest"/>
