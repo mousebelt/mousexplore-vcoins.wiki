@@ -81,7 +81,7 @@ account | String | YES | account
  POST /settxfee
 ```
 
-<fee> is a real and is rounded to the nearest 0.00000001
+`<fee>` is a real and is rounded to the nearest 0.00000001
 
 ### QUERY PARAMS
 
@@ -141,8 +141,9 @@ confirm | Number | NO | minconf
  POST /getreceivedbyaddress
 ```
 
-<bitcoinaddress> [minconf=1] 
-Returns the amount received by <bitcoinaddress> in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. 
+`<bitcoinaddress> [minconf=1]`
+
+Returns the amount received by `<bitcoinaddress>` in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. 
 
 ### QUERY PARAMS
 
@@ -229,7 +230,8 @@ address | String | YES | address
  GET /getaccount/:address
 ```
 
-<bitcoinaddress> 
+`<bitcoinaddress>`
+
 Returns the account associated with the given address. 
 
 ### QUERY PARAMS
@@ -258,8 +260,9 @@ address | String | YES | address
  GET /getaccountaddress/:account
 ```
 
-<account> 
-Returns the current bitcoin address for receiving payments to this account. If <account> does not exist, it will be created along with an associated new address that will be returned. 
+`<account>`
+
+Returns the current bitcoin address for receiving payments to this account. If `<account>` does not exist, it will be created along with an associated new address that will be returned. 
 
 ### QUERY PARAMS
 
@@ -287,7 +290,8 @@ account | String | YES | account
  GET /getaddressesbyaccount/:account
 ```
 
-<account>
+`<account>`
+
 Returns the list of addresses for the given account. 
 
 ### QUERY PARAMS
@@ -366,7 +370,8 @@ version 0.9 Returns the hash of the best (tip) block in the longest block chain.
  GET /getblock/:hash
 ```
 
-<hash> 
+`<hash>`
+
 Returns information about the block with the given hash. 
 
 ### QUERY PARAMS
@@ -420,8 +425,9 @@ hash | String | YES | hash
  GET /getblockhash/:index
 ```
 
-<index> 
-Returns hash of block in best-block-chain at <index>; index 0 is the genesis block
+`<index>`
+
+Returns hash of block in best-block-chain at `<index>`; index 0 is the genesis block
 
 ### QUERY PARAMS
 
@@ -453,7 +459,8 @@ index | Number | YES | index
  GET /gettransaction/:txid
 ```
 
-<txid> 
+`<txid>`
+
 Returns an object about the given transaction containing:
 
     "amount" : total amount of the transaction
@@ -494,7 +501,8 @@ txid | String | YES | txid
  GET /getrawtransaction/:txid
 ```
 
-<txid> 
+`<txid>`
+
 Returns raw transaction representation for given transaction id. 
 
 ### QUERY PARAMS
@@ -639,8 +647,9 @@ blockhash | String | YES | blockhash
  POST /sendfrom
 ```
 
-<fromaccount> <tobitcoinaddress> <amount> [minconf=1] [comment] [comment-to] 
-<amount> is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object).
+`<fromaccount> <tobitcoinaddress> <amount> [minconf=1] [comment] [comment-to]`
+
+`<amount>` is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using `[minconf]` confirmations. Returns the transaction ID if successful (not in JSON object).
 
 ### QUERY PARAMS
 
@@ -670,7 +679,8 @@ confrim | Number | YES | confrim
  POST /sendmany
 ```
 
-<fromaccount> {address:amount,...} [minconf=1] [comment]  
+`<fromaccount> {address:amount,...} [minconf=1] [comment]`
+
 amounts are double-precision floating point numbers.
 
 ### QUERY PARAMS
@@ -701,8 +711,9 @@ confrim | Number | YES | minconf
  POST /sendtoaddress
 ```
 
-<bitcoinaddress> <amount> [comment] [comment-to]
-<amount> is a real and is rounded to 8 decimal places. Returns the transaction ID <txid> if successful.
+`<bitcoinaddress> <amount> [comment] [comment-to]`
+
+`<amount>` is a real and is rounded to 8 decimal places. Returns the transaction ID `<txid>` if successful.
 
 ### QUERY PARAMS
 
