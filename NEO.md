@@ -9,7 +9,7 @@ neo-vcoin apis
 #### Asset
 [getBalance](#getBalance)  
 #### Block
-[getBlockByHeight](#getBlockByHeight)  
+[getLastBlockHash](#getLastBlockHash)  
 [getBlockByHeight](#getBlockByHeight)  
 [getBlockCount](#getBlockCount)  
 [getBlockHashByHeight](#getBlockHashByHeight)  
