@@ -12,5 +12,7 @@ http://18.205.122.159:2001
 http://18.205.122.159:2000
 
 - Bitcoin vcoin api  
+http://35.173.152.54:8001
+>GET http://35.173.152.54:8001/api/v1/getblockcount
 
 - Ethereum vcoin api  
