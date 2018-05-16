@@ -1,1 +1,16 @@
 Welcome to the nrlxplore-vcoins wiki!
+
+- Neo vcoin api
+http://18.205.122.159:8001
+>GET http://18.205.122.159:8001/api/v1/blockcount
+
+- Litecoin vcoin api
+http://18.205.122.159:2001
+>GET http://18.205.122.159:2001/api/v1/getblockcount
+
+- Stellar vcoin api
+http://18.205.122.159:2000
+
+- Bitcoin vcoin api
+
+- Ethereum vcoin api
