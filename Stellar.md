@@ -1,22 +1,26 @@
 # Public Rest API for Stellar Node
-## General API Information
-* The base endpoint is: **http://**
-* All endpoints return a JSON object.
+Stellar apis
 
-* For `GET` endpoints, parameters must be sent as a `query string`.
-* For `POST`, `PUT`, and `DELETE` endpoints, the parameters may be sent as a
-  `query string` or in the `request body` with content type
-  `application/x-www-form-urlencoded`. You may mix parameters between both the
-  `query string` and `request body` if you wish to do so.
-* Parameters may be sent in any order.
-* If a parameter sent in both the `query string` and `request body`, the
-  `query string` parameter will be used.
+# Summary
+[Get latest ledgers](#get-latest-ledgers)  
+[Get ledger](#get-ledger)  
+[Get Latest transactions](#get-latest-transactions)  
+[Get transactions by ledger](#get-transactions-by-ledger)  
+[Get Latest operations](#get-latest-operations)  
+[Get operations by transaction](#get-operations-by-transaction)  
+[Get transaction by transaction hash](#get-transaction-by-transaction-hash)  
+[Get account information by accountID](#get-account-information-by-accountid)  
+[Get operations by accountID](#get-operations-by-accountid)  
+[Get transactions by account](#get-transactions-by-account)  
+[Get payments by account](#get-payments-by-account)  
+[Get Offers by account](#get-offers-by-account)  
+[Get effects by account](#get-effects-by-account)  
+[Get Latest effects](#get-latest-effects)  
 
-## Endpoint security type
-* Endpoint can only be accessed from specified client for provided REST APIs.
-* Every APIs needs Authorization.
 
+***
 
+# API Details
 
 ## Get latest ledgers
 
