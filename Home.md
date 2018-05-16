@@ -10,6 +10,8 @@ http://18.205.122.159:2001
 
 # Stellar vcoin api  
 http://18.205.122.159:2000
+>POST http://18.205.122.159:2000/api/v1/ledgers/latest
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Stellar-Vcoin-API#get-latest-ledgers
 
 # Bitcoin vcoin api  
 http://35.173.152.54:8001
