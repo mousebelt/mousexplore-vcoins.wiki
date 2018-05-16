@@ -44,7 +44,6 @@ vcoin apis
 ***
 
 # RPC Call apis
-[RPC Call apis](#rpc-call-apis)  
 
 
 ## getnewaddress
