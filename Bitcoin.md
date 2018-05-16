@@ -5,10 +5,10 @@ https://en.bitcoin.it/wiki/Original_Bitcoin_client/API_calls_list
 vcoin apis  
 >api prefix: '/api/v1'  
 
-## Summary
+# Summary
 [RPC Call apis](#rpc-call-apis-1)  
 [Utility apis](#utility-apis-1)  
-### RPC Call apis
+## RPC Call apis
 [getnewaddress](#getnewaddress)  
 [setaccount](#setaccount)  
 [settxfee](#settxfee)  
@@ -32,7 +32,7 @@ vcoin apis
 [sendtoaddress](#sendtoaddress)  
 [listtransactions](#listtransactions)  
 
-### Utility apis
+## Utility apis
 [Get latest blocks](#get-latest-blocks)  
 [Get Bitcoin blocks from given block height with offset](#get-bitcoin-blocks-from-given-block-height-with-offset)  
 [Get Bitcoin block info from given block height](#get-bitcoin-block-info-from-given-block-height)  
@@ -42,6 +42,10 @@ vcoin apis
 
 
 ***
+
+# RPC Call apis
+[RPC Call apis](#rpc-call-apis)  
+
 
 ## getnewaddress
 ```
