@@ -11,8 +11,8 @@ Get block list in height desecending order by offset, count
 
 Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
-offset | Number | NO | 0 | offset from latest block
-count | Number | NO | 10 | block count
+offset | Number | No | 0 | offset from latest block
+count | Number | No | 10 | block count
 
 
 * returns
