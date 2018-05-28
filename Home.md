@@ -23,11 +23,11 @@ Hosted at: `http://18.205.122.159:2001`
 
 
 ## Bitcoin vcoin api  
-Hosted at: `http://35.173.152.54:8001`
+Hosted at: `http://35.173.152.54`
 
 [Link to Bitcoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin)
 
-`GET http://35.173.152.54:8001/api/v1/getblockcount`
+`GET http://35.173.152.54/api/v1/getblockcount`
 
 ## Ethereum vcoin api  
 [Link to Ethereum Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Ethereum)
