@@ -24,7 +24,7 @@ _for successed case_
 block = {
     height,
     hash,
-    timestamp
+    time
 }
 ```
 
