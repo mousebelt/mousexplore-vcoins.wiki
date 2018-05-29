@@ -17,6 +17,10 @@ count | Number | No | 10 | block count
 
 * returns
 
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin#get-latest-blocks-from-offset-and-count  
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Ethereum#get-latest-blocks  
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/NEO#getBlocks  
+
 _for successed case_
 ```
 { status: 200, msg: 'success', data: [block] }
