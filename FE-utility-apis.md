@@ -35,7 +35,7 @@ _for failed case_
 ## get transaction list
 ```
 Get transaction list by offset, count, order.
-Working on btc, ltc nodes.
+Working on btc, ltc, ethereum nodes.
 ```
 - method: GET
 - url: /transactions 
@@ -51,6 +51,7 @@ order | Boolean | No | 0 | 0 => newest first, 1 => oldest first
 * returns
 
 >https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin#get-transactions-by-offset-count-order  
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Ethereum#get-transaction-list-by-offset-count-order  
 
 _for successed case_
 ```
