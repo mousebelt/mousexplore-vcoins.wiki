@@ -32,3 +32,31 @@ _for failed case_
 { status: 400, msg: 'error string', data: error }
 ```
 
+## get transaction list
+```
+Get transaction list by offset, count, order.
+```
+- method: GET
+- url: /transactions 
+- params
+
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+offset | Number | No | 0 | offset
+count | Number | No | 10 | block count
+order | Boolean | No | 0 | 0 => newest first order, 1 => time ascending order
+
+
+* returns
+
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin#get-bitcoin-transaction-by-offset-count-order
+
+_for successed case_
+```
+{ status: 200, msg: 'success', data: [transaction] }
+```
+
+_for failed case_
+```
+{ status: 400, msg: 'error string', data: error }
+```
