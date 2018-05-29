@@ -7,7 +7,7 @@ vcoin apis
 [Create Account](#create-account)  
 [Make Transaction](#make-transaction)  
 [Get Updated Transaction](#get-updated-transaction)  
-[Get Block list from offset and count](#get-block-list-from-offset-and-count)  
+[Get Block list](#get-block-list)  
 [Get Block list from offset and count](#get-block-list-from-offset-and-count)  
 [Get Latest Blocks](#get-latest-blocks)  
 [Get Block Detail](#get-block-detail)  
