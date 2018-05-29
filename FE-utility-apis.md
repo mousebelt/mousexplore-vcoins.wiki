@@ -3,7 +3,7 @@ These apis will be used in Frontend.
 ## get block list
 ```
 Get block list in height desecending order by offset, count.
-Working on btc, eth, neo, ltc nodes.
+Working on btc, eth, neo, ltc, stellar nodes.
 ```
 - method: GET
 - url: /blocks 
@@ -35,6 +35,7 @@ _for failed case_
 ## get transaction list
 ```
 Get transaction list by offset, count, order.
+Working on btc, ltc nodes.
 ```
 - method: GET
 - url: /transactions 
