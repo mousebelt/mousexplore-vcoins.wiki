@@ -44,7 +44,7 @@ Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 offset | Number | No | 0 | offset
 count | Number | No | 10 | block count
-order | Boolean | No | 0 | 0 => newest first order, 1 => time ascending order
+order | Boolean | No | 0 | 0 => newest first, 1 => oldest first
 
 
 * returns
