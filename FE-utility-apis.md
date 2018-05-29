@@ -20,12 +20,6 @@ count | Number | No | 10 | block count
 _for successed case_
 ```
 { status: 200, msg: 'success', data: [block] }
-
-block = {
-    height,
-    hash,
-    time
-}
 ```
 
 _for failed case_
