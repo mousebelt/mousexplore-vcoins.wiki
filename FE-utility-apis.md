@@ -49,7 +49,7 @@ order | Boolean | No | 0 | 0 => newest first, 1 => oldest first
 
 * returns
 
->https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin#get-bitcoin-transaction-by-offset-count-order
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin#get-transactions-by-offset-count-order  
 
 _for successed case_
 ```
