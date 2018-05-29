@@ -1,9 +1,9 @@
-We need to review and add apis.
-This page defines apis : @method, @url, @params, @returns
+These apis will be used in Frontend.
 
 ## get block list
 ```
-Get block list in height desecending order by offset, count
+Get block list in height desecending order by offset, count.
+Working on btc, eth, neo, ltc nodes.
 ```
 - method: GET
 - url: /blocks 
