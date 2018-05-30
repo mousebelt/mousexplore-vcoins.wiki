@@ -52,6 +52,8 @@ order | Boolean | No | 0 | 0 => newest first, 1 => oldest first
 
 >https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin#get-transactions-by-offset-count-order  
 >https://github.com/gedanziger/nrlxplore-vcoins/wiki/Ethereum#get-transaction-list-by-offset-count-order  
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/NEO#getTransactions  
+>https://github.com/gedanziger/nrlxplore-vcoins/wiki/Stellar#get-latest-transactions  
 
 _for successed case_
 ```
