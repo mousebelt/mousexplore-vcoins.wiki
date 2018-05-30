@@ -35,7 +35,7 @@ _for failed case_
 ## get transaction list
 ```
 Get transaction list by offset, count, order.
-Working on btc, ltc, ethereum nodes.
+Working on btc, ltc, ethereum, neo, stellar nodes.
 ```
 - method: GET
 - url: /transactions 
