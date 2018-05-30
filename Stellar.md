@@ -2,9 +2,9 @@
 Stellar apis
 
 # Summary
-[Get latest ledgers](#get-latest-ledgers)  
+[Get ledgers](#get-ledgers)  
+[Get transactions](#get-transactions)  
 [Get ledger](#get-ledger)  
-[Get Latest transactions](#get-latest-transactions)  
 [Get transactions by ledger](#get-transactions-by-ledger)  
 [Get Latest operations](#get-latest-operations)  
 [Get operations by transaction](#get-operations-by-transaction)  
@@ -22,18 +22,19 @@ Stellar apis
 
 # API Details
 
-## Get latest ledgers
+## Get ledgers
 
 ```
-GET /api/v1/ledgers/latest
+GET /api/v1/ledgers
 ```
-Get latest ledger list.
+Get ledger list.
 
 ### QUERY PARAMS
 
 Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
 count | Number | No | 10 | ledger count to get
+order | Number | No | 0 | 0 => newest first, 1 => oldest first
 cursor | String | No| 0 | 0 for first page, and next or prev value of response of this api
 
 
@@ -48,15 +49,24 @@ cursor | String | No| 0 | 0 for first page, and next or prev value of response o
 "msg": "success",
 "next": "23442324233",
 "prev": "23442324128",
-"data": [
-        {   
-		  "sequence": "17730975", "timeStamp": "1472533979", 
-		  "hash": "16a77f2b7d8d7a0204585ab1c3c73da73746dbb1e93ac2fd7e0ab8c3303657cf"
-		  "transactions": 10, 
-		  "operations": 22, 
-        },
-        ...
-    ]
+"data": [ledger]
+}
+
+ledger = {
+	"id": "60c6f04a605a79d386214c46775f02a850f13860dd336ed44e48cb2e964bd765",
+	"paging_token": "38693085491757056",
+	"hash": "60c6f04a605a79d386214c46775f02a850f13860dd336ed44e48cb2e964bd765",
+	"prev_hash": "6ffaea6716c56d792e7f9f31191355b62a9454db4a0ec2240307baf652cef834",
+	"sequence": 9008936,
+	"transaction_count": 4,
+	"operation_count": 48,
+	"closed_at": "2018-05-17T09:04:35Z",
+	"total_coins": "103927355953.6556009",
+	"fee_pool": "1898328354.2316593",
+	"base_fee_in_stroops": 100,
+	"base_reserve_in_stroops": 5000000,
+	"max_tx_set_size": 200,
+	"protocol_version": 9,
 }
 ```
 
@@ -68,7 +78,6 @@ cursor | String | No| 0 | 0 for first page, and next or prev value of response o
   "error": ""   //error message
 }
 ```
-
 
 
 ## Get ledger
@@ -114,7 +123,7 @@ ledger | String | YES | sequence or hash
 ```
 
 
-## Get Latest transactions
+## Get transactions
 
 GET /api/v1/transactions
 
@@ -122,8 +131,10 @@ GET /api/v1/transactions
 
 Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------ | ------------
-count | Number | No | 10 | count of transactions
-cursor | String | No | 0 | 0 for first page, and next or prev value of response of this api
+count | Number | No | 10 | ledger count to get
+order | Number | No | 0 | 0 => newest first, 1 => oldest first
+cursor | String | No| 0 | 0 for first page, and next or prev value of response of this api
+
 
 ### RETURN
 
@@ -132,19 +143,23 @@ cursor | String | No | 0 | 0 for first page, and next or prev value of response 
 
 ```javascript
 {
+"status": 200,
 "msg": "success",
 "next": "23442324233",
 "next": "23442324128",
-"data": [
-        {   
-		  "hash": "8febfdb00d2920f65af42d4f28d118742a95b0f3ea134ebd980cf302e7818317",
-		  "account": "GARMAQQ45FYTFSCLBREX5M3JTTBZ5MWDMU5DOGZRHXU6SG2GX4CB7IAF",
-		  "timeStamp": "2015-09-24T10:07:09Z",
-		  "operations": 11,
-		  "ledger": 17733198,
-        },
-        ...
-    ]
+"data": [transaction]
+}
+
+transaction: {
+	"id": "e974960c67a19311b2ef507a8ecaf7efc0e504de07de6982a556e8030c380d70",
+	"paging_token": "38693085491765248",
+	"hash": "e974960c67a19311b2ef507a8ecaf7efc0e504de07de6982a556e8030c380d70",
+	"ledger": 9008936,
+	"created_at": "2018-05-17T09:04:35Z",
+	"source_account": "GCTHNQGSSHOKSLHN75ZLRRCAZYKD3TCNQ57NKOB4SWNXXTDTTL23TUEN",
+	"source_account_sequence": "37537369921953584",
+	"fee_paid": 3800,
+	"operation_count": 38,
 }
 ```
 
