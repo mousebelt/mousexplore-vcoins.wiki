@@ -3,16 +3,17 @@
 vcoin apis  
 
 # Summary
+[Get block list from offset and count](#get-block-list-from-offset-and-count)  
+[Get transaction list by offset, count, order](#get-transaction-list-by-offset-count-order)  
+[Get block by hash](#get-block-by-hash)  
+
 [Get Balance](#get-balance)  
 [Create Account](#create-account)  
 [Make Transaction](#make-transaction)  
 [Get Updated Transaction](#get-updated-transaction)  
 [Get Block list](#get-block-list)  
-[Get Block list from offset and count](#get-block-list-from-offset-and-count)  
 [Get Latest Blocks](#get-latest-blocks)  
-[Get Block Detail](#get-block-detail)  
 [Get transactions from blocknumber](#get-transactions-from-blocknumber)  
-[Get transaction list by offset, count, order](#get-transaction-list-by-offset-count-order)  
 [Get transaction list From Account](#get-transaction-list-from-account)  
 [Get transaction count From Account](#get-transaction-count-from-account)  
 [Get tx info from txHash](#get-tx-info-from-txhash)  
@@ -333,18 +334,18 @@ count | Number | YES | count of blocks to get
 }
 ```
 
-## Get Block Detail
+## Get Block by hash
 ```
- POST /api/v1/block
+ GET /api/v1/block/:hash
 ```
 
-Get block info from blockNumber.
+Get block by hash.
 
 ### QUERY PARAMS
 
 Name | Type | Mandatory | Description
 ------------ | ------------ | ------------ | ------------
-blocknum | Number | YES | start block number
+hash | String | YES | block hash
 
 
 ### RETURN
@@ -354,28 +355,47 @@ blocknum | Number | YES | start block number
 
 ```javascript
 {
-"msg": "success",
-"data": [
-        {   
-           blockNumber: "5556102", 
-           timeStamp: "1472533979", 
-           transactions: 260, 
-           hash: "0x1716fe362ce1711ccc7727d72f1becd8d585318dcae48c714d7b7b25f7c3d6ae", 
-           parentHash: "0x3c192dfa22e832633723b57897cd9e00024a0ed341e2de274d2bbeeee5921bbe", 
-           sha3Uncles: "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347", 
-           minedBy: "0xb2930b35844a230f00e51431acae96fe543a0347", 
-           difficulty: "3,162,739,934,758,047", 
-           totalDifficulty: "4,003,097,177,949,420,847,497", 
-           size: "38742 bytes", 
-           gasUsed: "7,993,537 (99.92%)", 
-           gasLimit: "8,000,029", 
-           nonce: "0xa9cdfb1c086bb04b", 
-           unclesReward: "0", 
-           extraData: "0x73656f3234242342e34242323d324324"
-          },
-        ...
-    ]
+  status: 200,
+  "msg": "success",
+  "data": block
 }
+
+block =  {
+        "difficulty": "2491701778",
+        "extraData": "0xda83010807846765746888676f312e31302e318777696e646f7773",
+        "gasLimit": 69822376,
+        "gasUsed": 380803,
+        "hash": "0xc3e4a0062bd4f07ca83bbd803201c939f454e002a839d1a1db3516ca8549a90b",
+        "logsBloom": "0x00000000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000008000000000000000000000000000000000000000000000000020000000000000000000800000000000000400000020010000000000000000000000000000000000000000000000000000000000000000000000000400080100000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000800040000000000000020000000000000000000000000000000000000000000000000000000000000000000",
+        "miner": "0xe24246e6dCBb07BC15A1f9C3833fc1877DF4c80e",
+        "mixHash": "0x1bcd3eeefc87c8d753205194a7b75f8935f45e3c849850adb226c51a4e68e15a",
+        "nonce": "0xf7d7564feb25d1c0",
+        "number": 3345120,
+        "parentHash": "0xed1a6328aab46b17604cc6b91329f68a29588ba3f1bdbad6808ae34e0cdbb230",
+        "receiptsRoot": "0xe65654cab99e49aa06ddb19d4ecc87b8b84dd1ac0897ee80241876df2aaa08c4",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": 2020,
+        "stateRoot": "0xce268ab8aab38b36f1e66882b2ec030d527101a9c39ba17784b12618215dc993",
+        "timestamp": 1527753924,
+        "totalDifficulty": "8437350175819964",
+        "transactions": [
+            "0x1b528ec2c7aa7608719493b3d54f2594761b09a2c466d9c0a7692a6c60c27026",
+            "0x31ee61a0629b912e10480e719c7b1864f140ba38e0560c621b85862887112b54",
+            "0x9b17fbebf3ca494d0f5fe60b36ca10f2586d4bb7760e34a82fbb870afa1de6d8",
+            "0xf3965f2e1904ae4273d36d4ac12fda4e525d8ee07747862c66a895dbbe965250",
+            "0xe0f33ccfbc32b367488eab33089deca0d1cfb7b76b83990d16a4b025aac5abed",
+            "0x73a64fd2ad429af4a72bb194a18070989de8d3ba9ad313536e129371e39180e5",
+            "0x630bbd384efa7ea4eba0f4c60bd8e513895ab0d9b6c1b6730ca22d97accd190a",
+            "0x811bf1637394367d47f6192e0b61dd0d8282c7bfecf52ff190c20a85ab2303dd",
+            "0x22e5e4b1f20da7019eda4b9cebc90b9b552ca0f7250392b2efdff202523df1a5",
+            "0x947734fe6f5e46491cde12c16be9b7a0e733846c755a127cb286958977be2a4b",
+            "0xba6b79c217f3837abf4ccbeea166e6fe13e46f7f0d3ec382982117ee8e5ec391",
+            "0x174a1216341da800a419911302782591819c83720a89e96395a95ceecc44bf98",
+            "0x4131d5e02551e1ad0cde1bd53c51ba38a7ef3c0ea529738721f379ba79d2a3bc"
+        ],
+        "transactionsRoot": "0x2dfce38f39adbd3ad1406c2d232585f95700feb84bfd41fb67e62ecc1139e44b",
+        "uncles": []
+    }
 ```
 
 * for failed case
@@ -387,6 +407,78 @@ blocknum | Number | YES | start block number
 }
 ```
 
+## Get Block by height
+```
+ GET /api/v1/block-height/:height
+```
+
+Get block by height.
+
+### QUERY PARAMS
+
+Name | Type | Mandatory | Description
+------------ | ------------ | ------------ | ------------
+height | Number | YES | block hash
+
+
+### RETURN
+
+* for successed case
+`status code:` 200
+
+```javascript
+{
+  status: 200,
+  "msg": "success",
+  "data": block
+}
+
+block =  {
+        "difficulty": "2491701778",
+        "extraData": "0xda83010807846765746888676f312e31302e318777696e646f7773",
+        "gasLimit": 69822376,
+        "gasUsed": 380803,
+        "hash": "0xc3e4a0062bd4f07ca83bbd803201c939f454e002a839d1a1db3516ca8549a90b",
+        "logsBloom": "0x00000000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000008000000000000000000000000000000000000000000000000020000000000000000000800000000000000400000020010000000000000000000000000000000000000000000000000000000000000000000000000400080100000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000800040000000000000020000000000000000000000000000000000000000000000000000000000000000000",
+        "miner": "0xe24246e6dCBb07BC15A1f9C3833fc1877DF4c80e",
+        "mixHash": "0x1bcd3eeefc87c8d753205194a7b75f8935f45e3c849850adb226c51a4e68e15a",
+        "nonce": "0xf7d7564feb25d1c0",
+        "number": 3345120,
+        "parentHash": "0xed1a6328aab46b17604cc6b91329f68a29588ba3f1bdbad6808ae34e0cdbb230",
+        "receiptsRoot": "0xe65654cab99e49aa06ddb19d4ecc87b8b84dd1ac0897ee80241876df2aaa08c4",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": 2020,
+        "stateRoot": "0xce268ab8aab38b36f1e66882b2ec030d527101a9c39ba17784b12618215dc993",
+        "timestamp": 1527753924,
+        "totalDifficulty": "8437350175819964",
+        "transactions": [
+            "0x1b528ec2c7aa7608719493b3d54f2594761b09a2c466d9c0a7692a6c60c27026",
+            "0x31ee61a0629b912e10480e719c7b1864f140ba38e0560c621b85862887112b54",
+            "0x9b17fbebf3ca494d0f5fe60b36ca10f2586d4bb7760e34a82fbb870afa1de6d8",
+            "0xf3965f2e1904ae4273d36d4ac12fda4e525d8ee07747862c66a895dbbe965250",
+            "0xe0f33ccfbc32b367488eab33089deca0d1cfb7b76b83990d16a4b025aac5abed",
+            "0x73a64fd2ad429af4a72bb194a18070989de8d3ba9ad313536e129371e39180e5",
+            "0x630bbd384efa7ea4eba0f4c60bd8e513895ab0d9b6c1b6730ca22d97accd190a",
+            "0x811bf1637394367d47f6192e0b61dd0d8282c7bfecf52ff190c20a85ab2303dd",
+            "0x22e5e4b1f20da7019eda4b9cebc90b9b552ca0f7250392b2efdff202523df1a5",
+            "0x947734fe6f5e46491cde12c16be9b7a0e733846c755a127cb286958977be2a4b",
+            "0xba6b79c217f3837abf4ccbeea166e6fe13e46f7f0d3ec382982117ee8e5ec391",
+            "0x174a1216341da800a419911302782591819c83720a89e96395a95ceecc44bf98",
+            "0x4131d5e02551e1ad0cde1bd53c51ba38a7ef3c0ea529738721f379ba79d2a3bc"
+        ],
+        "transactionsRoot": "0x2dfce38f39adbd3ad1406c2d232585f95700feb84bfd41fb67e62ecc1139e44b",
+        "uncles": []
+    }
+```
+
+* for failed case
+`status code:` 400
+
+```javascript
+{
+  "error": ""   //error message
+}
+```
 
 ## Get transactions from blocknumber
 ```
