@@ -5,6 +5,7 @@ vcoin apis
 # Summary
 [Get block list from offset and count](#get-block-list-from-offset-and-count)  
 [Get transaction list by offset, count, order](#get-transaction-list-by-offset-count-order)  
+[Get block by height](#get-block-by-height)  
 [Get block by hash](#get-block-by-hash)  
 
 [Get Balance](#get-balance)  
