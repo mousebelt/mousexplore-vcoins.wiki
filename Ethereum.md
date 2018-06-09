@@ -87,7 +87,7 @@ Get transaction list.
 ### QUERY PARAMS
 
 Name | Type | Mandatory | Default | Description
------------- | ------------ | ------------ | ------------
+------------ | ------------ | ------------ | ------------ | ------------
 contract | String | NO | 0 | address of specified contract
 offset | Number | NO | 0 | offset
 count | Number | NO | 10 | transaction count
