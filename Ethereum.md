@@ -1,6 +1,7 @@
 # Public Rest API for Ethereum Node
 
 vcoin apis  
+>prefix: /api/v1  
 
 # Summary
 [Get block list from offset and count](#get-block-list-from-offset-and-count)  
@@ -9,7 +10,8 @@ vcoin apis
 [Get block details by hash or height](#get-block-details-by-hash-or-height)  
 [Get transaction from hash](#get-transaction-from-hash)  
 [Get transaction details from hash](#get-transaction-details-from-hash)  
-[Get address related transaction by offset, count, order](#get-address-related-transaction-by-offset-count-order)  
+[Get transactions from account by offset, count, order](#get-transactions-from-account-by-offset-count-order)  
+[Get transaction count from account](#get-transaction-count-from-account)
 [Get Balance](#get-balance)  
 [Search](#search)  
 [Send signed transaction](#send-signed-transaction)  
@@ -21,7 +23,7 @@ vcoin apis
 
 ## Get Block list from offset and count
 ```
- GET /api/v1/blocks
+ GET /blocks
 ```
 
 get block list in latest order from offset and count.
@@ -77,7 +79,7 @@ block = {
 
 ## Get transaction list by offset, count, order
 ```
- GET /api/v1/transactions
+ GET /transactions
 ```
 
 Get transaction list.
@@ -86,6 +88,7 @@ Get transaction list.
 
 Name | Type | Mandatory | Default | Description
 ------------ | ------------ | ------------ | ------------
+contract | String | NO | 0 | address of specified contract
 offset | Number | NO | 0 | offset
 count | Number | NO | 10 | transaction count
 order | Number | NO | 0 | 0 => newest first, 1 => oldest first
@@ -134,7 +137,7 @@ transaction = {
 
 ## Get Block by hash or height
 ```
- GET /api/v1/block/:hash
+ GET /block/:hash
 ```
 
 Get block by hash or height
@@ -161,7 +164,7 @@ hash | String | YES | block hash or block number
 
 ## Get block details by hash or height
 ```
- GET /api/v1/blockdetails/:hash
+ GET /blockdetails/:hash
 ```
 
 Get block details by hash or height
@@ -189,7 +192,7 @@ hash | String | YES | block hash or block number
 
 ## Get transaction from hash
 ```
- GET /api/v1/tx/:hash
+ GET /tx/:hash
 ```
 
 Get transaction from hash
@@ -221,7 +224,7 @@ hash | String | YES | transaction hash
 
 ## Get transaction details from hash
 ```
- GET /api/v1/txdetails/:hash
+ GET /txdetails/:hash
 ```
 
 Get transaction details from hash
@@ -308,9 +311,9 @@ txdetails = {
 ```
 
 
-## Get address related transaction by offset, count, order
+## Get transactions from account by offset, count, order
 ```
- GET /api/v1/address/txs/:address
+ GET /address/txs/:address
 ```
 
 Get address related transactions
@@ -344,9 +347,43 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 }
 ```
 
+## Get transaction count From Account
+```
+ GET /address/gettransactioncount/:address
+```
+
+Get count of transactions of an account.
+
+### QUERY PARAMS
+
+Name | Type | Mandatory | Description
+------------ | ------------ | ------------ | ------------
+address | String | YES | account address
+
+### RETURN
+
+* for successed case
+
+```javascript
+{
+  "status": 200
+  "msg": "success",
+  "data": 50
+}
+```
+
+* for failed case
+
+```javascript
+{
+  "status": 200
+  "msg": "fail",
+  "error": "invalid parameters"   //error message
+}
+
 ## Get Balance
 ```
-GET /api/v1/balance/:address
+GET /balance/:address
 ```
 Get balance of specified address as unit of ETH.
 
