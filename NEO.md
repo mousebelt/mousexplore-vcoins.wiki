@@ -190,11 +190,10 @@ return: { status: 200, msg: 'success', data: { total, result: [txdetails] } }
 - Get the balance of the address.
 ```
  GET /balance/:address
-
- * @return
- * { "status": 200, "msg": "success", "data": { address, balance, n_tx: addrRow.txs.length } }
- * 
- * balance: [
+```
+```
+return { "status": 200, "msg": "success", "data": { address, balance, n_tx: addrRow.txs.length } }
+ balance: [
      asset,
      value,
      ticker,
