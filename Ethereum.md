@@ -402,7 +402,11 @@ address | STRING | YES | address to get balance
 {
   status: 200,
   msg: 'success',
-  data: 0.2   //ether value of balance 
+  data: [ 
+    { symbol: 'ETH', balance: '17.920794152679405' },
+    { symbol: 'XXX', balance: '9896272678' },
+    { symbol: 'RRR', balance: '31960000' } 
+    ]
 }
 ```
 
@@ -460,8 +464,8 @@ raw | STRING | YES | raw data
 * for successed case
 
 ```javascript
-{   
-"status" : 200,
+{
+  "status" : 200,
   "data" : {
     "blockNumber" : 3404962,
     "status" : true,
@@ -478,7 +482,7 @@ raw | STRING | YES | raw data
     "cumulativeGasUsed" : 21000,
     "transactionIndex" : 0
   },
-  "msg" : "success" 
+  "msg" : "success"
 }
 ```
 
