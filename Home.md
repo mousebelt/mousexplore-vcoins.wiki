@@ -9,11 +9,11 @@ GET http://18.205.122.159:8001/api/v1/blockcount
 
 
 ## Litecoin vcoin api  
-Hosted at: http://18.205.122.159:2001
+Hosted at: http://34.205.147.124
 
 [Link to Litecoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Litecoin)
 
-GET http://18.205.122.159:2001/api/v1/getblockcount
+GET http://34.205.147.124/api/v1/getblockcount
 
 
 ## Stellar vcoin api  
