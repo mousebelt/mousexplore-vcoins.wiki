@@ -1,11 +1,11 @@
 Welcome to the nrlxplore-vcoins wiki!
 
 ## Neo vcoin api  
-Hosted at: http://18.205.122.159:8001
+Hosted at: http://18.232.163.132
 
 [Link to Neo Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Neo)
 
-GET http://18.205.122.159:8001/api/v1/blockcount
+GET http://18.232.163.132/api/v1/blockcount
 
 
 ## Litecoin vcoin api  
