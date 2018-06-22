@@ -32,6 +32,7 @@ GET http://35.173.152.54/api/v1/getblockcount
 ## Ethereum vcoin api  
 [Link to Ethereum Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Ethereum)
 
-Hosted at: http://18.232.254.235
+Mainnet: http://18.232.254.235  
+Testnet: http://18.209.104.0  
 
 GET http://18.232.254.235/api/v1/blocks
