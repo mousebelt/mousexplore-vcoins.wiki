@@ -9,7 +9,7 @@ GET http://18.232.163.132/api/v1/blockcount
 
 
 ## Litecoin vcoin api  
-Hosted at: http://34.207.140.33
+mainnet: http://34.207.140.33
 
 [Link to Litecoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Litecoin)
 
