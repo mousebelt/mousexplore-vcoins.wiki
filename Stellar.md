@@ -343,7 +343,7 @@ hash | String | YES | hash of transaction
 
 
 ## Get operations by transaction hash
-GET /api/v1/txs/operations/:hash
+GET /api/v1/tx/operations/:hash
 
 ### QUERY PARAMS
 
