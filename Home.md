@@ -14,7 +14,7 @@ new mainnet instance: http://34.239.180.150
 
 [Link to Litecoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Litecoin)
 
-GET http://34.207.140.33/api/v1/getblockcount
+GET http://34.239.180.150/api/v1/getblockcount
 
 
 ## Stellar vcoin api  
