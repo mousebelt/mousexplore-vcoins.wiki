@@ -9,7 +9,7 @@ GET http://54.152.5.218/api/v1/blockcount
 
 
 ## Litecoin vcoin api  
-mainnet: http://34.207.140.33
+mainnet: http://34.207.140.33 (Do not use this)  
 new mainnet instance: http://34.239.180.150
 
 [Link to Litecoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Litecoin)
