@@ -20,7 +20,7 @@ GET http://34.239.180.150/api/v1/getblockcount
 ## Stellar vcoin api  
 [Link to Stellar Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Stellar#get-latest-ledgers)
 
-GET http://18.205.122.159:2000/api/v1/ledgers
+GET http://18.205.122.159/api/v1/ledgers
 
 
 ## Bitcoin vcoin api  
