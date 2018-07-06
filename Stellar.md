@@ -240,9 +240,10 @@ GET /api/v1/ledger/txs/:sequence
 
 ### QUERY PARAMS
 
-Name | Type | Mandatory | Description
------------- | ------------ | ------------ | ------------
-sequence | String | YES | ledger sequence
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+count | Number | No | 10 | tx count
+cursor | String | NO | undefined | cursor. undefined means first page
 
 
 ### RETURN
