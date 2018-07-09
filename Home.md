@@ -1,39 +1,38 @@
 Welcome to the nrlxplore-vcoins wiki!
 
 ## Neo vcoin api  
-Hosted at: http://54.152.5.218
+Hosted at: https://neo.mousebelt.com
 
 [Link to Neo Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Neo)
 
-GET http://54.152.5.218/api/v1/blockcount
+GET https://neo.mousebelt.com/api/v1/blockcount
 
 
 ## Litecoin vcoin api  
-mainnet: http://34.207.140.33 (Do not use this)  
-new mainnet instance: http://34.239.180.150
+new mainnet instance: https://ltc.mousebelt.com
 
 [Link to Litecoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Litecoin)
 
-GET http://34.239.180.150/api/v1/getblockcount
+GET https://ltc.mousebelt.com/api/v1/getblockcount
 
 
 ## Stellar vcoin api  
 [Link to Stellar Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Stellar#get-latest-ledgers)
 
-GET http://18.205.122.159/api/v1/ledgers
+GET https://xlm.mousebelt.com/api/v1/ledgers
 
 
 ## Bitcoin vcoin api  
-Hosted at: http://35.173.152.54
+Hosted at: https://btc.mousebelt.com
 
 [Link to Bitcoin Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Bitcoin)
 
-GET http://35.173.152.54/api/v1/getblockcount
+GET https://btc.mousebelt.com/api/v1/getblockcount
 
 ## Ethereum vcoin api  
 [Link to Ethereum Vcoin API](https://github.com/gedanziger/nrlxplore-vcoins/wiki/Ethereum)
 
-Mainnet: http://18.232.254.235  
-Testnet: http://18.209.104.0  
+Mainnet: https://eth.mousebelt.com  
+Testnet: https://eth-ropsten.mousebelt.com  
 
-GET http://18.232.254.235/api/v1/blocks
+GET https://eth.mousebelt.com/api/v1/blocks
