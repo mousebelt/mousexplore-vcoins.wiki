@@ -30,13 +30,13 @@ vcoin apis
  GET /monitor
 ```
 
-* for successed case
+#### Success
 
 ```javascript
 { status: 200, msg: "success", data: "Server is working now !" }
 ```
 
-* for failed case
+#### Success
 
 status: 400
 ```javascript
@@ -49,13 +49,13 @@ status: 400
  GET /monitor/db
 ```
 
-* for successed case
+#### Success
 
 ```javascript
 { status: 200, msg: "success", data: "Db is working now !" }
 ```
 
-* for failed case
+#### Failure
 
 status: 400
 ```javascript
@@ -68,13 +68,13 @@ status: 400
  GET /monitor/rpc
 ```
 
-* for successed case
+#### Success
 
 ```javascript
 { status: 200, msg: "sccuess", data: protocolVersion }
 ```
 
-* for failed case
+#### Failure
 
 status: 400
 ```javascript
@@ -98,7 +98,8 @@ count | Number | Yes | 10 | count of blocks to get
 
 ### RETURN
 
-* for successed case
+#### Success
+
 `status code:` 200
 
 ```javascript
@@ -128,7 +129,7 @@ block = {
         }
 ```
 
-* for failed case
+#### Failure
 `status code:` 400
 
 ```javascript
@@ -156,7 +157,8 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 
 ### RETURN
 
-* for successed case
+#### Success
+
 `status code:` 200
 
 ```javascript
@@ -184,7 +186,7 @@ transaction = {
     }
 ```
 
-* for failed case
+#### Failure
 `status code:` 400
 
 ```javascript
@@ -212,7 +214,8 @@ hash | String | YES | block hash or block number
 
 ### RETURN
 
-* for successed case
+#### Success
+
 `status code:` 200
 
 ```javascript
@@ -239,7 +242,8 @@ hash | String | YES | block hash or block number
 
 ### RETURN
 
-* for successed case
+#### Success
+
 `status code:` 200
 
 ```javascript
@@ -267,14 +271,14 @@ hash | String | YES | transaction hash
 
 ### RETURN
 
-* for successed case
+#### Success
 `status code:` 200
 
 ```javascript
 { status: 200, msg: "success", data: transaction }
 ```
 
-* for failed case
+#### Failure
 `status code:` 400
 
 ```javascript
@@ -299,7 +303,7 @@ hash | String | YES | transaction hash
 
 ### RETURN
 
-* for successed case
+#### Success
 `status code:` 200
 
 ```javascript
@@ -367,7 +371,7 @@ txdetails = {
     }
 ```
 
-* for failed case
+#### Failure
 `status code:` 400
 
 ```javascript
@@ -394,7 +398,7 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 
 ### RETURN
 
-* for successed case
+#### Success
 `status code:` 200
 
 ```javascript
@@ -404,7 +408,7 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 }
 ```
 
-* for failed case
+#### Failure
 `status code:` 400
 
 ```javascript
@@ -428,7 +432,7 @@ address | String | YES | account address
 
 ### RETURN
 
-* for successed case
+#### Success
 
 ```javascript
 {
@@ -438,7 +442,7 @@ address | String | YES | account address
 }
 ```
 
-* for failed case
+#### Failure
 
 ```javascript
 {
@@ -462,7 +466,7 @@ address | STRING | YES | address to get balance
 
 ### RETURN
 
-* for successed case
+#### Success
 `status code:` 200
 
 ```javascript
@@ -477,7 +481,7 @@ address | STRING | YES | address to get balance
 }
 ```
 
-* for failed case
+#### Failure
 `status code:` 400
 
 ```javascript
@@ -496,7 +500,7 @@ key param can be txid or blockNo, blockHash, address.
 
 ### RETURN
 
-* for successed case
+#### Success
 
 ```javascript
 { status: 200, msg: 'sccuess', data: { type } }
@@ -506,7 +510,7 @@ type = 'transaction'
 type = 'address'
 ```
 
-* for failed case
+#### Failure
 
 ```javascript
 { status: 400, msg: 'errors', data: err }
@@ -528,7 +532,7 @@ raw | STRING | YES | raw data
 
 ### RETURN
 
-* for successed case
+#### Success
 
 ```javascript
 {
@@ -553,7 +557,7 @@ raw | STRING | YES | raw data
 }
 ```
 
-* for failed case
+#### Failure
 
 ```javascript
 { status: 400, msg: 'errors', data: err }
