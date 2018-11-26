@@ -20,6 +20,9 @@ vcoin apis
 [Search](#search)  
 [Send signed transaction](#send-signed-transaction)  
 
+[Get transaction history by ticker, address](#get-transaction-history-by-ticker-address)  
+[Get sent or received tx history](#get-sent-or-received-tx-history)  
+
 ***
 
 # API Details
@@ -30,13 +33,13 @@ vcoin apis
  GET /monitor
 ```
 
-#### Success
+* for successed case
 
 ```javascript
 { status: 200, msg: "success", data: "Server is working now !" }
 ```
 
-#### Success
+* for failed case
 
 status: 400
 ```javascript
@@ -49,13 +52,13 @@ status: 400
  GET /monitor/db
 ```
 
-#### Success
+* for successed case
 
 ```javascript
 { status: 200, msg: "success", data: "Db is working now !" }
 ```
 
-#### Failure
+* for failed case
 
 status: 400
 ```javascript
@@ -68,13 +71,13 @@ status: 400
  GET /monitor/rpc
 ```
 
-#### Success
+* for successed case
 
 ```javascript
 { status: 200, msg: "sccuess", data: protocolVersion }
 ```
 
-#### Failure
+* for failed case
 
 status: 400
 ```javascript
@@ -98,8 +101,7 @@ count | Number | Yes | 10 | count of blocks to get
 
 ### RETURN
 
-#### Success
-
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -129,7 +131,7 @@ block = {
         }
 ```
 
-#### Failure
+* for failed case
 `status code:` 400
 
 ```javascript
@@ -157,8 +159,7 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 
 ### RETURN
 
-#### Success
-
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -186,7 +187,7 @@ transaction = {
     }
 ```
 
-#### Failure
+* for failed case
 `status code:` 400
 
 ```javascript
@@ -214,8 +215,7 @@ hash | String | YES | block hash or block number
 
 ### RETURN
 
-#### Success
-
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -242,8 +242,7 @@ hash | String | YES | block hash or block number
 
 ### RETURN
 
-#### Success
-
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -271,14 +270,14 @@ hash | String | YES | transaction hash
 
 ### RETURN
 
-#### Success
+* for successed case
 `status code:` 200
 
 ```javascript
 { status: 200, msg: "success", data: transaction }
 ```
 
-#### Failure
+* for failed case
 `status code:` 400
 
 ```javascript
@@ -303,7 +302,7 @@ hash | String | YES | transaction hash
 
 ### RETURN
 
-#### Success
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -371,7 +370,7 @@ txdetails = {
     }
 ```
 
-#### Failure
+* for failed case
 `status code:` 400
 
 ```javascript
@@ -398,7 +397,7 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 
 ### RETURN
 
-#### Success
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -408,7 +407,7 @@ order | Number | NO | 0 | 0 => newest first, 1 => oldest first
 }
 ```
 
-#### Failure
+* for failed case
 `status code:` 400
 
 ```javascript
@@ -432,7 +431,7 @@ address | String | YES | account address
 
 ### RETURN
 
-#### Success
+* for successed case
 
 ```javascript
 {
@@ -442,7 +441,7 @@ address | String | YES | account address
 }
 ```
 
-#### Failure
+* for failed case
 
 ```javascript
 {
@@ -466,7 +465,7 @@ address | STRING | YES | address to get balance
 
 ### RETURN
 
-#### Success
+* for successed case
 `status code:` 200
 
 ```javascript
@@ -481,7 +480,7 @@ address | STRING | YES | address to get balance
 }
 ```
 
-#### Failure
+* for failed case
 `status code:` 400
 
 ```javascript
@@ -500,7 +499,7 @@ key param can be txid or blockNo, blockHash, address.
 
 ### RETURN
 
-#### Success
+* for successed case
 
 ```javascript
 { status: 200, msg: 'sccuess', data: { type } }
@@ -510,7 +509,7 @@ type = 'transaction'
 type = 'address'
 ```
 
-#### Failure
+* for failed case
 
 ```javascript
 { status: 400, msg: 'errors', data: err }
@@ -532,7 +531,7 @@ raw | STRING | YES | raw data
 
 ### RETURN
 
-#### Success
+* for successed case
 
 ```javascript
 {
@@ -557,8 +556,138 @@ raw | STRING | YES | raw data
 }
 ```
 
-#### Failure
+* for failed case
 
 ```javascript
 { status: 400, msg: 'errors', data: err }
+```
+
+
+## Get transaction history by ticker, address
+```
+ GET /tx_history_by_ticker/:address
+```
+
+Get transaction history by ticker and address
+
+### QUERY PARAMS
+
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+offset | Number | NO | 0 | offset
+count | Number | NO | 10 | transaction count
+order | Number | NO | 0 | 0 => newest first, 1 => oldest first
+ticker | String | NO | ETH | ETH => ETH tx, SPN => SPN token txs
+
+### RETURN
+
+* for successed case
+`status code:` 200
+
+```javascript
+{
+    "status": 200,
+    "msg": "success",
+    "data": {
+        "total": 15,
+        "result": [
+            {
+                "_id": "5bfa2335c0278aea30b1a85e",
+                "hash": "0xfa815305cc1abb45a3e625a56cc515f0db1679a8142fe8c46dfe2df5eb86cdcb",
+                "__v": 0,
+                "blocknumber": 3396769,
+                "fee": 5322873229017088,
+                "from": "0x5a8018a918719c39230d542c4bb23dd9974fa7f6",
+                "timestamp": 1543080157,
+                "to": "0x9aab5ac0173c01c0cf9d8484e177c47e19b5dd22",
+                "tokenAmount": 20,
+                "tokenFrom": "0x5a8018a918719c39230d542c4bb23dd9974fa7f6",
+                "tokenSymbol": "SPN",
+                "tokenTo": "cfef41ae8c02145dec2fae43179d35d4c732816",
+                "value": 0
+            }, ...
+        ]
+    }
+}
+```
+
+* for failed case
+`status code:` 400
+
+```javascript
+{
+  "error": ""   //error message
+}
+```
+
+## Get sent or received tx history
+```
+ GET /tx_history_by_ticker/:address
+```
+
+Get sent or received transaction history by address
+
+### QUERY PARAMS
+
+Name | Type | Mandatory | Default | Description
+------------ | ------------ | ------------ | ------------ | ------------
+offset | Number | NO | 0 | offset
+count | Number | NO | 10 | transaction count
+order | Number | NO | 0 | 0 => newest first, 1 => oldest first
+mode | String | NO | all | "sent", "received", else "all"
+
+### RETURN
+
+* for successed case
+`status code:` 200
+
+```javascript
+{
+    "status": 200,
+    "msg": "success",
+    "data": {
+        "total": 18,
+        "result": [
+            {
+                "_id": "5bfa2336c0278aea30b1aa1e",
+                "hash": "0x1e8808188dec609d98aa072459dba848aa7c09dc11fe48b0f019047d8da55922",
+                "__v": 0,
+                "blocknumber": 3396776,
+                "fee": 449100000000000,
+                "from": "0x5a8018a918719c39230d542c4bb23dd9974fa7f6",
+                "timestamp": 1543080262,
+                "to": "0x0cfef41ae8c02145dec2fae43179d35d4c732816",
+                "tokenAmount": null,
+                "tokenFrom": null,
+                "tokenSymbol": null,
+                "tokenTo": null,
+                "value": 0
+            },
+            {
+                "_id": "5bfa2335c0278aea30b1a85e",
+                "hash": "0xfa815305cc1abb45a3e625a56cc515f0db1679a8142fe8c46dfe2df5eb86cdcb",
+                "__v": 0,
+                "blocknumber": 3396769,
+                "fee": 5322873229017088,
+                "from": "0x5a8018a918719c39230d542c4bb23dd9974fa7f6",
+                "timestamp": 1543080157,
+                "to": "0x9aab5ac0173c01c0cf9d8484e177c47e19b5dd22",
+                "tokenAmount": 20,
+                "tokenFrom": "0x5a8018a918719c39230d542c4bb23dd9974fa7f6",
+                "tokenSymbol": "SPN",
+                "tokenTo": "cfef41ae8c02145dec2fae43179d35d4c732816",
+                "value": 0
+            }, ...
+        ]
+    }
+}
+```
+
+* for failed case
+`status code:` 400
+
+```javascript
+{
+  "error": ""   //error message
+}
 ```
