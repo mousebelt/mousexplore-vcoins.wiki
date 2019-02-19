@@ -36,3 +36,8 @@ Mainnet: https://eth.mousebelt.com
 Testnet: https://eth-ropsten.mousebelt.com  
 
 GET https://eth.mousebelt.com/api/v1/blocks
+
+## Loom explorer api  
+[Link to Loom Explorer API](https://github.com/norestlabs/mousexplore-vcoins/blob/master/Loom-Mongo/API.md)
+
+Stardust explorer: http://100.26.147.215:3000/api/v1/monitor/service
